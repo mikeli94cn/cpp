@@ -1,10 +1,12 @@
 # cpp
 
 ## Description
-c++ programming language
+
+## C++ programming language
 
 ## contemporary c++
-Contemporary C++ isn't just novel features
+
+## Contemporary C++ isn't just novel features
 
 - Some key features and techniques are old, e.g.,
   - Classes with constructors and destructors
